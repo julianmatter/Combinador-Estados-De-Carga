@@ -1,0 +1,17 @@
+# Ignorar archivos .spec
+main.spec
+
+# Ignorar ejecutables
+*.exe
+
+# Ignorar carpetas de salida de construcción
+dist/
+build/
+
+# Ignorar archivos temporales
+*.tmp
+*.log
+
+# Ignorar archivos cache en python
+__pycache__/
+*.pyc
